@@ -1,0 +1,27 @@
+{
+  "name": "sveltekit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SvelteKit SSR sample for App Service Builder.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.17"
+  },
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "start": "node build",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-node": "6.0.7",
+    "@sveltejs/kit": "3.5.2",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
+    "svelte": "5.60.2",
+    "vite": "8.4.2"
+  },
+  "imports": {
+    "#lib/*": "./src/lib/*"
+  }
+}
